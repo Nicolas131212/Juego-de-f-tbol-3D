@@ -14,7 +14,7 @@
 <section id="connect" class="screen"><div class="panel"><h2>USA TU MÓVIL COMO MANDO</h2><p>Escanea este código QR con la cámara del móvil.</p><div id="qr"></div><p id="connectionStatus">Creando conexión...</p><button id="play">JUGAR</button><p class="small">También puedes jugar con el teclado del ordenador.</p></div></section>
 <div id="game"><div id="hud"></div><button id="exit">SALIR</button></div>
 <section id="mobile" class="screen"><div class="panel"><h1>MANDO</h1><p id="mobileStatus">Conectando al partido...</p><div id="mobilePad"><div id="stick"><div id="knob"></div></div><div><button data-action="pass">PASE</button><button data-action="shoot">CHUTAR</button><button data-action="sprint">SPRINT</button></div></div><p class="small">Mueve el joystick para controlar al jugador.</p></div></section>
-<script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script><script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.152.2/three.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js'"></script><script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 const $=id=>document.getElementById(id);let mode='quick',peer=null,conn=null,remote={x:0,z:0,sprint:false},keys={},scene,camera,renderer,hero,ball,score=0,clock=0,animating=false;
 function screen(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('on'));$('game').style.display='none';$(id).classList.add('on')}
